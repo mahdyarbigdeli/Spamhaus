@@ -121,12 +121,6 @@ MikroTik fetch + import  ←──── firewall rules ── drop IPs
 
 ---
 
-## 📄 License
-This project is released under the MIT License.  
-See [LICENSE](LICENSE) for details.
-
----
-
 ## 🤝 Contributing
 Pull requests and issues are welcome for improvements or additional features.
 
